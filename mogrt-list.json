@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "name": "BORNO 01",
+      "file": "BORNO 01.mogrt",
+      "category": "Titles",
+      "size": 19399,
+      "sha256": "ba4cb3341c3d23a254f6861833116f88cdee2175d1e1b975c5e409ebe01bfffd"
+    },
+    {
+      "name": "BORNO 02",
+      "file": "BORNO 02.mogrt",
+      "category": "Titles",
+      "size": 19311,
+      "sha256": "060004b11ff9da0383a7b97ec32a9f600a421601a82a68e657d3b00913569dcc"
+    },
+    {
+      "name": "BORNO 03",
+      "file": "BORNO 03.mogrt",
+      "category": "Titles",
+      "size": 19283,
+      "sha256": "e167c7ec361c35af4032c33315855f98215dad1ca9d5e6be684b60427abbbd0d"
+    },
+    {
+      "name": "BORNO 04",
+      "file": "BORNO 04.mogrt",
+      "category": "Titles",
+      "size": 19256,
+      "sha256": "2c0edd05523e4b4e4e8fc5bdd8ef028180820f0e00eb0e517a4a381fe0ca5ca5"
+    },
+    {
+      "name": "BORNO 05",
+      "file": "BORNO 05.mogrt",
+      "category": "Titles",
+      "size": 19306,
+      "sha256": "ae7c3e0a47ba2306d70014b1779011dfdbb342f97c9e1118c2da6ca587e412c8"
+    },
+    {
+      "name": "BORNO 06",
+      "file": "BORNO 06.mogrt",
+      "category": "Titles",
+      "size": 19248,
+      "sha256": "b0dff8682904125625046d05654a6015a4e08ef1c230aa7ff77a8171b3b2d8c3"
+    }
+  ]
+}
